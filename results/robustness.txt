@@ -1,0 +1,5 @@
+without the first third: tilt 85.38 deg, period 1189 d, eccentricity 0.212, chi-square 24.0
+without the middle third: tilt 85.69 deg, period 1176 d, eccentricity 0.245, chi-square 34.6
+without the last third: tilt 85.62 deg, period 1177 d, eccentricity 0.217, chi-square 36.0
+tilt 38.67 deg, period 500-3000 d, eccentricity up to 0.99: lowest chi-square 2543 (period 1187 d, eccentricity 0.99)
+tilt 141.33 deg, period 500-3000 d, eccentricity up to 0.99: lowest chi-square 4824 (period 1201 d, eccentricity 0.99)

@@ -1,0 +1,8 @@
+parallax without bias 2.584 mas; photocenter orbit times sin(tilt) 0.986 +- 0.010 au
+predicted K1 if the companion is dark 9.32 +- 0.10 km/s (published 9.51 +- 0.09)
+pulsating star 1.57 Msun: companion 0.81 Msun from the DR4 orbit alone, if dark
+pulsating star 1.83 Msun: companion 0.88 Msun from the DR4 orbit alone, if dark
+pulsating star 2.00 Msun: companion 0.93 Msun from the DR4 orbit alone, if dark
+share of the light, from velocities: 1.1% (95%: below 1.9%)
+share of the light, from pulsation timing: 0.8% (95%: below 1.9%)
+a companion of M_G 5.3 to 5.7 (about 0.9 Msun on the main sequence) would give 2.0 to 2.9%
